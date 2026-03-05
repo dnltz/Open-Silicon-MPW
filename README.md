@@ -36,6 +36,7 @@ would like to add more subcategories or abbreviations, request them via a GitHub
 | Analog | Power Management IC | PMIC |
 | Digital | Microcontroller | MCU |
 | Digital | Microprocessor | MPU |
+| Digital | I2C Device | I2CDEV |
 | Digital | RISC-V Core | RISCV |
 | Digital | Memory Controller | MEMCTRL |
 | Digital | DMA Controller | DMA |
